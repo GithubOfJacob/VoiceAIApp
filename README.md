@@ -114,3 +114,18 @@ WHERE codigo_registro = '123456';
 ```
 
 Luego ingresar `app-movil-001` en la pantalla **Ajustes** de la app.
+
+## Exportar repositorio a otro PC
+
+```bash
+git clone https://github.com/TU_USUARIO/cornerst-app.git
+cd cornerst-app
+# Para el backend
+cd CornerstoneProyect
+cp backend_api/.env.example backend_api/.env   # y editar con claves reales
+docker compose up -d
+# Para la app
+cd ..
+npm install
+npx expo start
+```
